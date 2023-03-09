@@ -135,7 +135,7 @@ local function remove_one(node)
 
   local function do_remove()
     if M.remove(node) then
-      notify.info(notify.render_path(node.absolute_path) .. " was properly removed.")
+      -- notify.info(notify.render_path(node.absolute_path) .. " was properly removed.")
     end
     local explorer = core.get_explorer()
     -- reload regardless of watchers, as they may not deliver events in time e.g. macOS
